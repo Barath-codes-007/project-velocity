@@ -6,6 +6,8 @@ No frameworks, no backend, no dependencies, no downloaded assets: all artwork is
 ## Overview
 Run through eight handcrafted worlds, from the Training Grounds to the Sentinel's final gauntlet. Each stage introduces one new hazard, has its own palette, parallax scenery, weather/ambient effects, music and speed curve. Beyond the campaign there is an Endless mode that cycles through every zone and a seeded Daily Challenge.
 
+**▶ [Play the live demo](https://barath-codes-007.github.io/project-velocity/)**
+
 ## Features
 - **8 campaign stages** with stage intro banners, completion screen, stars (1–3), rewards and sequential unlocks. See the table below.
 - **Core runner mechanics**: variable-height jump, double jump, slide (and fast-fall), jump buffering and coyote time, accelerating speed, accurate AABB collisions.
