@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>PROJECT VELOCITY</title>
+<meta name="theme-color" content="#070b1a">
+<link rel="icon" href="src/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="src/css/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="960" height="540" aria-label="Game canvas"></canvas>
+  <div id="hud" class="hidden">
+    <div class="hl"><div class="score"><b id="h-score">0</b><small>SCORE</small></div><div class="dist"><b id="h-dist">0</b> m</div></div>
+    <div class="hc"><div class="stg" id="h-stage"></div><div class="bar"><i id="h-prog"></i></div></div>
+    <div class="hr"><div class="crys"><i class="gem"></i><b id="h-cry">0</b></div><div id="h-combo" class="combo"></div><button id="h-pause" class="ico" aria-label="Pause">❚❚</button></div>
+    <div class="hb"><div id="h-lives"></div><div id="h-pw"></div><div id="h-ab" class="ab"><span id="h-abn"></span><div><i id="h-abf"></i></div></div></div>
+    <div id="h-hint" class="hint"></div>
+  </div>
+  <div id="touch" class="hidden"><button data-t="slide">SLIDE</button><button data-t="ab">ABILITY</button><button data-t="jump">JUMP</button></div>
+  <div id="banner"></div>
+  <div id="screen"></div>
+  <div id="toasts"></div>
+  <div id="fade"></div>
+  <div id="rotate"><b>Rotate your device</b><span>PROJECT VELOCITY plays best in landscape</span></div>
+</div>
+<noscript>PROJECT VELOCITY needs JavaScript enabled.</noscript>
+<script type="module" src="src/js/main.js"></script>
+</body>
+</html>

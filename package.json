@@ -1,0 +1,9 @@
+{
+  "name": "project-velocity",
+  "version": "1.0.0",
+  "description": "PROJECT VELOCITY — an original multi-stage endless runner (HTML5 Canvas, Web Audio). No dependencies.",
+  "private": true,
+  "license": "MIT",
+  "scripts": { "start": "node server.js", "edge": "node server.js --edge" },
+  "engines": { "node": ">=16" }
+}

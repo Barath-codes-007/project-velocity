@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 150">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#38e8ff"/><stop offset=".55" stop-color="#b78bff"/><stop offset="1" stop-color="#ff3df2"/></linearGradient></defs>
+<g transform="skewX(-12) translate(22 0)">
+<path d="M18 26h46l-8 16H26zM74 26h20l-8 16H66z" fill="#ff3df2" opacity=".9"/>
+<path d="M0 44h60l-8 16H-8z" fill="#38e8ff" opacity=".8"/>
+<text x="62" y="108" font-family="'Segoe UI',Arial,sans-serif" font-weight="900" font-style="italic" font-size="84" letter-spacing="3" fill="url(#g)" stroke="#070b1a" stroke-width="2" paint-order="stroke">VELOCITY</text>
+<text x="66" y="40" font-family="'Segoe UI',Arial,sans-serif" font-weight="800" font-size="20" letter-spacing="14" fill="#cfe9ff">PROJECT</text>
+<path d="M66 124h400" stroke="url(#g)" stroke-width="4"/><path d="M66 134h260" stroke="url(#g)" stroke-width="2" opacity=".6"/>
+</g></svg>
